@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-chalk text-ink font-sans antialiased}
+*:focus-visible{outline:2px solid #2B50FF;outline-offset:2px}
+.btn{@apply inline-flex items-center justify-center gap-2 bg-ink text-white px-5 py-3 text-sm font-bold transition hover:bg-cobalt disabled:bg-zinc-300 disabled:cursor-not-allowed}
+.btn-o{@apply inline-flex items-center justify-center gap-2 border border-ink px-4 py-2 text-sm font-semibold hover:bg-ink hover:text-white transition}
+.inp{@apply w-full border border-line bg-white px-3 py-2.5 text-sm}
+.err{@apply text-xs text-red-600 mt-1}
+@keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+.pop{animation:pop .6s ease-out both}
+@media (prefers-reduced-motion:reduce){.pop{animation:none}}
